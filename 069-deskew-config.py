@@ -1,7 +1,11 @@
 # config for 070-deskew.py
 
 # Threshold to consider a page "white" (mean lightness close to 100)
-WHITE_LIGHTNESS_THRESHOLD = 99.99
+# WHITE_LIGHTNESS_THRESHOLD = 99.99
+
+# 099.959394 056.jpg # white
+# 099.752997 257.jpg # non-white
+WHITE_LIGHTNESS_THRESHOLD = 99.9
 
 # Threshold to consider a page "black" (mean lightness close to 0)
 # black page with little white text can have 0.49 to 0.84
