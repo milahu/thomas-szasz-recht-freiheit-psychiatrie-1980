@@ -1,12 +1,38 @@
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Thomas S. Szasz - Recht, Freiheit und Psychiatrie (1980)
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](cover.avif)
+![Thomas S. Szasz - Recht, Freiheit und Psychiatrie (1980)](cover.avif)
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/3596267226
 
 <blockquote>
 
-TODO_BOOK_STORE_DESCRIPTION
+Recht, Freiheit und Psychiatrie. Auf dem Weg zum therapeutischen Staat?
+
+»Das schon 1963 in den USA publizierte ›Law, Liberty and Psychiatry‹
+(deutsch: ›Recht, Freiheit und Psychiatrie‹) ...
+ist noch genau so aktuell wie vor 15 Jahren.
+Der Klassiker gehört zum Besten,
+was bisher zum Thema Menschen- und Grundrechte psychiatrischer Patienten und Pseudopatienten
+veröffentlicht worden ist.
+
+Die ungemein ausführliche Schrift des amerikanischen Humanisten,
+versehen mit vielen historischen Beispielen psychiatrischen Unrechts,
+versucht, Freiheit und Freiheitsrechte der Betroffenen in allen ihren Aspekten zu analysieren,
+und unterbreitet aktuelle Reformvorschläge.«
+
+&mdash; Dieter Stortz, in: Psychologie Heute
+
+»Thomas S. Szasz, der in den USA lebende Psychiater,
+gehört zu den bedeutenden Kritikern der traditionellen Psychiatrie.«
+
+&mdash; Hans-Jürgen Heinrichs, in: Frankfurter Allgemeine Zeitung
+
+- Autor: Thomas S. Szasz
+- Übersetzer: Werner Schwarz
+- Verlag: Fischer Taschenbuch Verlag GmbH, Frankfurt am Main
+- Erscheinungsjahr: 1980
+- ISBN-10: 3596267226
+- ISBN-13: 9783596267224
 
 </blockquote>
 
@@ -20,11 +46,11 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 ## mirrors
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/thomas-szasz-recht-freiheit-psychiatrie-1980
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/thomas-szasz-recht-freiheit-psychiatrie-1980
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/thomas-szasz-recht-freiheit-psychiatrie-1980
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/thomas-szasz-recht-freiheit-psychiatrie-1980
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/thomas-szasz-recht-freiheit-psychiatrie-1980
 
 
 
