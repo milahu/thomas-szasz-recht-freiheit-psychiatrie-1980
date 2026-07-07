@@ -45,27 +45,41 @@ args+=(
   --scale "$scale"
   --image-format avif
   --text-format html
-  --doc-title "$doc_title"
   --doc-modified "$doc_modified"
-  --doc-isbn 0000000000000
-)
-todo_args+=(
-  --doc-title ""
-  --doc-subtitle ""
-  --doc-description ""
-  --doc-subject ""
-  --doc-date 2025
+  --color-image-pages 353
+  --doc-title "Recht, Freiheit und Psychiatrie"
+  --doc-subtitle "Auf dem Weg zum therapeutischen Staat?"
+  --doc-description "»Das schon 1963 in den USA publizierte ›Law, Liberty and Psychiatry‹
+(deutsch: ›Recht, Freiheit und Psychiatrie‹) ...
+ist noch genau so aktuell wie vor 15 Jahren.
+Der Klassiker gehört zum Besten,
+was bisher zum Thema Menschen- und Grundrechte psychiatrischer Patienten und Pseudopatienten
+veröffentlicht worden ist.
+
+Die ungemein ausführliche Schrift des amerikanischen Humanisten,
+versehen mit vielen historischen Beispielen psychiatrischen Unrechts,
+versucht, Freiheit und Freiheitsrechte der Betroffenen in allen ihren Aspekten zu analysieren,
+und unterbreitet aktuelle Reformvorschläge.«
+
+&mdash; Dieter Stortz, in: Psychologie Heute
+
+»Thomas S. Szasz, der in den USA lebende Psychiater,
+gehört zu den bedeutenden Kritikern der traditionellen Psychiatrie.«
+
+&mdash; Hans-Jürgen Heinrichs, in: Frankfurter Allgemeine Zeitung"
+  --doc-subject "psychiatry"
+  --doc-date 1980
   --doc-edition 1
-  --doc-extent "123 pages"
-  --doc-author ""
-  --doc-introducer ""
-  --doc-contributor ""
-  --doc-translator ""
-  --doc-publisher ""
+  --doc-extent "352 pages"
+  --doc-author "Thomas S. Szasz"
+  # --doc-introducer ""
+  # --doc-contributor ""
+  --doc-translator "Werner Schwarz"
+  --doc-publisher "Fischer Taschenbuch Verlag GmbH, Frankfurt am Main"
   --doc-language de
-  --doc-isbn 0000000000000
-  --doc-cover-image 070-deskew/999.jpg
-  --canonical-url-base https://milahu.github.io/todo/
+  --doc-isbn 9783596267224
+  --doc-cover-image 070-deskew/353.jpg
+  --canonical-url-base https://milahu.github.io/thomas-szasz-recht-freiheit-psychiatrie-1980/
 )
 
  printf '>'
