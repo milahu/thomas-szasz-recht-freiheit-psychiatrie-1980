@@ -2,6 +2,9 @@
 
 # Threshold to consider a page "white" (mean lightness close to 100)
 # WHITE_LIGHTNESS_THRESHOLD = 99.99
+
+# 099.959394 056.jpg # white
+# 099.752997 257.jpg # non-white
 WHITE_LIGHTNESS_THRESHOLD = 99.9
 
 image_dir = "065-remove-page-borders"
